@@ -35,7 +35,7 @@ def main():
     print('-' * 40)
     print(f'Size: {os.path.getsize(filepath)} bytes')
     print('Creation time:', format_time(start.st_mtime))
-    print('Modification time:', format_time(start.st_atime))
+    print('Modification time:', format_time(start.st_mtime))
     print('Access time:', format_time(start.st_atime))
     print(f'Rights: {oct(start.st_mode & 0o777)}')
     print('UID:', start.st_uid)
