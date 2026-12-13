@@ -2,7 +2,7 @@
 
 A script for collecting file metadata: size, timestamps, access rights, UID/GID, and MD5, SHA-1, SHA-256 checksums.
 
-## ⚙ Требования
+## ⚙ Requirements
 
 - Python 3.11+
 - Standard library (no third-party dependencies)
