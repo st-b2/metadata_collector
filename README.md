@@ -14,9 +14,9 @@ python meta_coll.py path/to/file
 ```
 ## ✨ Implementation notes
 
-- Файл читается блоками по 4096 байт, поэтому скрипт подходит и для больших файлов.
-- Все три хеша (MD5, SHA-1, SHA-256) вычисляются за одно чтение файла.
-- Временные метки форматируются как ГГГГ-ММ-ДД ЧЧ:ММ:СС; если значение None, выводится N/A.
+- The file is read in 4096-byte blocks, so the script is suitable for large files as well.
+- All three hashes (MD5, SHA-1, SHA-256) are calculated in a single file read.
+- Timestamps are formatted as YYYY-MM-DD HH:MM:SS; if None, N/A is displayed.
 
 ## 📌 Output fields
 
